@@ -24,6 +24,7 @@ TCUP Hub Notes
   * [Document Tools: Data Sciences](https://byandell.github.io/DocumentTools/datasci/): tools & information about data sciences
   * [MafA Discovery](https://chalab2022.github.io/MafADiscovery/): interactive site deployed via GitHub Pages
   * [Patrick Freeland Guides](https://github.com/byandell/pfGuides)
+  * [Tribal Exchange Network (TXG) Examples](https://github.com/byandell/TXG_Examples)
 * Patrick Freeland Repos
   * [Tiered Sovereign Data Framework](https://atniclimate.github.io/TieredSovereignDataFramework/): tools for sovereign data protection in websites
   * [Dynamic Drought Module](https://atniclimate.github.io/dynamic-drought-module/?region=national&layers=hillshade%2Cnadm-drought%2Caiannh%2Cbia-reservations%2Cstates&view=brief): drought dashboard for Tribal Nations
@@ -31,6 +32,8 @@ TCUP Hub Notes
   * [ATNI Energy Task Forces](https://atniclimate.github.io/atni-task-force/): energy, data center, AI info page
 * [Sean Dudley, ASU](https://search.asu.edu/profile/867279)
   * [TCUP DSW Presentation (Sean Dudley)](https://drive.google.com/file/d/1_g4MHnYLSdwHXWmhLm-Drvavdd8yNU10/view)
+* [Tribal Exchange Network Group (TXG)](https://www.tribalexchangenetwork.org/)
+  * [Tribal Exchange Network Conference (TENC)](https://sites.google.com/view/2027tenc)
 
 ## Resources
 
