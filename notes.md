@@ -4,6 +4,7 @@ San Antonio
 
 - [The Alamo](https://www.thealamo.org)
 - [Riverwalk](https://www.thesanantonioriverwalk.com)
+- [Menger Hotel](https://www.mengerhotel.com/)
 
 ## Thursday, November 5th (Minuet Room)
 
